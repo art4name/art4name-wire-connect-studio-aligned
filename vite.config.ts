@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-  base: '/art4name-wire-connect-studio-lowercase/',  
+  base: '/art4name-wire-connect-studio-aligned/',
     plugins: [
       react(),
       tailwindcss(),
